@@ -1,0 +1,26 @@
+body {
+  background-color: #0f172a;   /* Dark blue background */
+  color: #f8fafc;              /* Light font color */
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.app-container {
+  padding: 30px;
+}
+
+/* Buttons */
+button {
+  background-color: #2563eb;   /* Blue button */
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
